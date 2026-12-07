@@ -26,6 +26,9 @@ for tk, maxexp in [("QQQ", 12), ("^NDX", 10)]:
         cr = [grid[i] - tot[i]*(grid[i+1]-grid[i])/(tot[i+1]-tot[i]) for i in range(len(grid)-1) if tot[i]*tot[i+1] < 0]
         flip = min(cr, key=lambda v: abs(v-S)) if cr else None
         ratio = nq / S
+        if tk.startswith("^"):  # indeks nie jest notowany przed sesja: przelicznik z ostatnich wspolnych zamkniec dziennych
+            a = yf.Ticker("NQ=F").history(period="10d").Close; b = t.history(period="10d").Close
+            a.index = a.index.date; b.index = b.index.date; cm = sorted(set(a.index) & set(b.index))[-1]; ratio = a[cm] / b[cm]
         print(f"\n=== {tk}: cena {S:.2f} ({ts}), wygasniecia {exps[0]}..{exps[-1]}, przelicznik na NQ x{ratio:.4f}")
         print(f"suma GEX przy obecnej cenie: {o.gex.sum()/1e9:+.2f} mld $ na 1% | 0DTE/najblizsze ({exps[0]}): {o[o.exp==exps[0]].gex.sum()/1e9:+.2f} mld")
         print("gamma flip:", None if flip is None else f"{flip:.2f} -> NQ {flip*ratio:.0f}", "| wszystkie przejscia:", [round(v*ratio) for v in cr])
