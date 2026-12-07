@@ -26,16 +26,18 @@ rows = []
 for nm, L in lv:
     if L is None or len(w) < 2: continue
     start = w.Open.iloc[0]; side = 1 if start < L else -1   # 1 = cena przychodzi od dolu
-    t = w[(w.Low <= L) & (w.High >= L)]; t = t[t.index > w.index[0]]
+    t = w[(w.Low <= L) & (w.High >= L)]   # poprawka 7.12.2026: pierwsza swieca okna tez sie liczy
     row = dict(data=day, okno="noc+sesja" if noc else "sesja", poziom=nm, nq=L, start=start, dotkniety=len(t) > 0, czas=None, wynik="nie dotkniety", cofniecie=None, przejscie=None)
     if len(t):
         t0 = t.index[0]; a = w[(w.index >= t0) & (w.index <= t0 + pd.Timedelta(minutes=30))]; res = "bez reakcji"
         for _, b in a.iterrows():
             back = (L - b.Low) if side == 1 else (b.High - L); thru = (b.High - L) if side == 1 else (L - b.Low)
+            if b.name == t0: back = 0   # poprawka 7.12.2026: w swiecy dotkniecia ruch po stronie nadejscia mogl byc przed dotknieciem
             if back >= 40 and thru >= 40: res = "niepewne"; break
             if back >= 40: res = "zatrzymal"; break
             if thru >= 40: res = "przebity"; break
-        row.update(czas=t0.strftime("%H:%M"), wynik=res, cofniecie=round(float((L - a.Low.min()) if side == 1 else (a.High.max() - L)), 1), przejscie=round(float((a.High.max() - L) if side == 1 else (L - a.Low.min())), 1))
+        a2 = a[a.index > t0] if len(a) > 1 else a
+        row.update(czas=t0.strftime("%H:%M"), wynik=res, cofniecie=round(float((L - a2.Low.min()) if side == 1 else (a2.High.max() - L)), 1), przejscie=round(float((a.High.max() - L) if side == 1 else (L - a.Low.min())), 1))
     rows.append(row)
 x = pd.DataFrame(rows); print(x.to_string(index=False))
 of = f"{H}/ocena_poziomow.csv"; old = pd.read_csv(of) if os.path.exists(of) else pd.DataFrame()

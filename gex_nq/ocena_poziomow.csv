@@ -1,0 +1,10 @@
+data,okno,poziom,nq,start,dotkniety,czas,wynik,cofniecie,przejscie
+2026-12-07,sesja,flip,27369,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_1,27966,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_2,27555,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_3,27143,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_1,26732,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_2,26321,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_3,26527,26599.0,True,09:30,przebity,113.5,116.8
+2026-12-07,sesja,call_ndx_1,25883,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_ndx_1,27035,26599.0,False,,nie dotkniety,,
