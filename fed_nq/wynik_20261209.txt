@@ -1,0 +1,15 @@
+KOMUNIKAT pobrany 19:00:02 UTC (czekanie 157.2 s)
+DECYZJA: PODWYZKA, przedzial 4.00-4.25% (poprzednio 3.75-4.00%, zmiana +25 pb)
+GLOSOWANIE: 12 za, 0 przeciw | PRZECIW: brak
+ZMIANY W TEKSCIE wzgledem poprzedniego komunikatu:
+  - BYLO:  The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.
+  + JEST:  The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate.
+  - BYLO:  The accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return of inflation to the Committee's 2 percent goal.
+  + JEST:  Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal.
+  + JEST:  For media inquiries, please email [email protected] or call 202-452-2955.
+PROGNOZY (mediany) pobrane po 2.9 s; lata: ['2026', '2027', '2028', '2029', 'dlugi okres']
+  PKB                          teraz [2.9, 2.5, 2.2, 2.3, 2.2] | September [2.3, 2.4, 2.2, 2.1, 2.0] | zmiana ['+0.6', '+0.1', '+0.0', '+0.2', '+0.2']
+  bezrobocie                   teraz [4.1, 4.2, 4.2, 4.2, 4.2] | September [4.1, 4.1, 4.1, 4.1, 4.2] | zmiana ['+0.0', '+0.1', '+0.1', '+0.1', '+0.0']
+  inflacja PCE                 teraz [3.7, 2.4, 2.2, 2.0, 2.0] | September [3.7, 2.3, 2.1, 2.0, 2.0] | zmiana ['+0.0', '+0.1', '+0.1', '+0.0', '+0.0']
+  inflacja bazowa PCE          teraz [3.3, 2.7, 2.3, 2.0] | September [3.4, 2.5, 2.2, 2.0] | zmiana ['-0.1', '+0.2', '+0.1', '+0.0']
+  stopa Fed (mediana kropek)   teraz [4.1, 4.6, 4.1, 3.6, 3.4] | September [4.1, 4.1, 3.9, 3.6, 3.2] | zmiana ['+0.0', '+0.5', '+0.2', '+0.0', '+0.2']
