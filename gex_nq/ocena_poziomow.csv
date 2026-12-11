@@ -1,0 +1,46 @@
+data,okno,poziom,nq,start,dotkniety,czas,wynik,cofniecie,przejscie
+2026-12-07,sesja,flip,27369,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_1,27966,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_2,27555,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,call_qqq_3,27143,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_1,26732,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_2,26321,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_qqq_3,26527,26599.0,True,09:30,przebity,113.5,116.8
+2026-12-07,sesja,call_ndx_1,25883,26599.0,False,,nie dotkniety,,
+2026-12-07,sesja,put_ndx_1,27035,26599.0,False,,nie dotkniety,,
+2026-12-08,sesja,flip,27262,26573.0,False,,nie dotkniety,,
+2026-12-08,sesja,call_qqq_1,27964,26573.0,False,,nie dotkniety,,
+2026-12-08,sesja,call_qqq_2,26730,26573.0,True,09:45,przebity,167.5,91.5
+2026-12-08,sesja,call_qqq_3,27553,26573.0,False,,nie dotkniety,,
+2026-12-08,sesja,put_qqq_1,26730,26573.0,True,09:45,przebity,167.5,91.5
+2026-12-08,sesja,put_qqq_2,26319,26573.0,False,,nie dotkniety,,
+2026-12-08,sesja,put_qqq_3,26525,26573.0,True,10:41,zatrzymal,87.8,43.0
+2026-12-08,sesja,call_ndx_1,25887,26573.0,False,,nie dotkniety,,
+2026-12-08,sesja,put_ndx_1,27038,26573.0,False,,nie dotkniety,,
+2026-12-09,sesja,flip,27232,26587.75,False,,nie dotkniety,,
+2026-12-09,sesja,call_qqq_1,27960,26587.75,False,,nie dotkniety,,
+2026-12-09,sesja,call_qqq_2,26727,26587.75,True,09:31,przebity,35.8,175.0
+2026-12-09,sesja,call_qqq_3,27549,26587.75,False,,nie dotkniety,,
+2026-12-09,sesja,put_qqq_1,26727,26587.75,True,09:31,przebity,35.8,175.0
+2026-12-09,sesja,put_qqq_2,26316,26587.75,False,,nie dotkniety,,
+2026-12-09,sesja,put_qqq_3,26521,26587.75,True,14:36,zatrzymal,275.8,2.8
+2026-12-09,sesja,call_ndx_1,25881,26587.75,False,,nie dotkniety,,
+2026-12-09,sesja,put_ndx_1,27033,26587.75,False,,nie dotkniety,,
+2026-12-10,sesja,flip,27268,26588.0,False,,nie dotkniety,,
+2026-12-10,sesja,call_qqq_1,27958,26588.0,False,,nie dotkniety,,
+2026-12-10,sesja,call_qqq_2,26724,26588.0,True,09:31,przebity,3.0,306.8
+2026-12-10,sesja,call_qqq_3,27135,26588.0,False,,nie dotkniety,,
+2026-12-10,sesja,put_qqq_1,26313,26588.0,True,11:44,przebity,83.5,40.0
+2026-12-10,sesja,put_qqq_2,26724,26588.0,True,09:31,przebity,3.0,306.8
+2026-12-10,sesja,put_qqq_3,26519,26588.0,True,10:24,przebity,84.0,109.0
+2026-12-10,sesja,call_ndx_1,25877,26588.0,False,,nie dotkniety,,
+2026-12-10,sesja,put_ndx_1,27028,26588.0,True,09:42,zatrzymal,395.2,2.8
+2026-12-11,sesja,flip,27060,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,call_qqq_1,26715,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,call_qqq_2,27537,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,call_qqq_3,27126,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,put_qqq_1,26304,26041.5,True,10:55,zatrzymal,45.2,145.8
+2026-12-11,sesja,put_qqq_2,26099,26041.5,True,09:30,zatrzymal,138.0,65.2
+2026-12-11,sesja,put_qqq_3,25893,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,call_ndx_1,25875,26041.5,False,,nie dotkniety,,
+2026-12-11,sesja,put_ndx_1,26025,26041.5,True,09:30,zatrzymal,139.2,64.0

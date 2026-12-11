@@ -1,0 +1,18 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+NQ teraz 26606.0 2026-12-07 08:44:00-05:00
+
+=== QQQ: cena 646.75 (2026-12-07 08:54:34-05:00), wygasniecia 2026-12-07..2026-12-31, przelicznik na NQ x41.1380
+suma GEX przy obecnej cenie: -3.44 mld $ na 1% | 0DTE/najblizsze (2026-12-07): -1.04 mld
+gamma flip: 657.38 -> NQ 27043 | wszystkie przejscia: [27043]
+najwieksze sciany call: 680 (NQ 27974; +0.43), 670 (NQ 27562; +0.30), 660 (NQ 27151; +0.28), 650 (NQ 26740; +0.28), 655 (NQ 26945; +0.19)
+najwieksze sciany put: 650 (NQ 26740; -0.54), 640 (NQ 26328; -0.42), 645 (NQ 26534; -0.38), 620 (NQ 25506; -0.36), 635 (NQ 26123; -0.35)
+najwiekszy GEX netto dodatni: 680 (NQ 27974; +0.22), 670 (NQ 27562; +0.16), 678 (NQ 27892; +0.04), 665 (NQ 27357; +0.03)
+najwiekszy GEX netto ujemny: 640 (NQ 26328; -0.33), 620 (NQ 25506; -0.33), 635 (NQ 26123; -0.31), 645 (NQ 26534; -0.26)
+
+=== ^NDX: cena 26895.39 (2026-12-04 16:00:00-05:00), wygasniecia 2026-12-07..2026-12-18, przelicznik na NQ x0.9892
+suma GEX przy obecnej cenie: -0.37 mld $ na 1% | 0DTE/najblizsze (2026-12-07): +0.04 mld
+gamma flip: 27214.03 -> NQ 26921 | wszystkie przejscia: [26921]
+najwieksze sciany call: 25850 (NQ 25572; +0.58), 27100 (NQ 26808; +0.32), 27500 (NQ 27204; +0.20), 28000 (NQ 27699; +0.17), 27000 (NQ 26709; +0.15)
+najwieksze sciany put: 27000 (NQ 26709; -0.40), 26200 (NQ 25918; -0.31), 26000 (NQ 25720; -0.29), 27500 (NQ 27204; -0.19), 28000 (NQ 27699; -0.18)
+najwiekszy GEX netto dodatni: 25850 (NQ 25572; +0.58), 27100 (NQ 26808; +0.30), 27220 (NQ 26927; +0.13), 25600 (NQ 25325; +0.02)
+najwiekszy GEX netto ujemny: 26200 (NQ 25918; -0.31), 26000 (NQ 25720; -0.28), 27000 (NQ 26709; -0.25), 26800 (NQ 26512; -0.06)
