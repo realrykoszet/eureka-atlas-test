@@ -7,7 +7,12 @@ for a in range(6):
     if len(h): break
     time.sleep(20)
 h.index = h.index.tz_convert("America/New_York"); h = h[["Open", "High", "Low", "Close", "Volume"]]
+# 14.12.2026 o 11:30 NY Yahoo przelaczylo NQ=F z serii grudniowej (NQZ26) na marcowa (NQH27, ok. +277 pkt).
+# Pliki NQ_1m do 14.12 wlacznie to seria grudniowa i nie sa nadpisywane; od 15.12 seria marcowa.
+# Osobne pliki NQZ26_1m_* i NQH27_1m_* z 13-14.12 zawieraja obie serie.
+ZAMROZONE_DO = pd.Timestamp("2026-12-14").date()
 for d, g in h.groupby(h.index.date):
+    if d <= ZAMROZONE_DO: continue
     f = f"{H}/NQ_1m_{d}.csv"; old = len(pd.read_csv(f)) if os.path.exists(f) else 0
     if len(g) >= old: g.to_csv(f); print(d, "zapisano", len(g), "(bylo", old, ")")
     else: print(d, "pominieto: nowy krotszy", len(g), "<", old)
