@@ -1,0 +1,33 @@
+
+== 2015-2026: 155 dni spadkowych, mediana spadku -2.7%, zakresu 3.6%
+  powrot do 45% zakresu w 1 sesji: zwykla 48% | ostrozna 14% | najpierw nowy dolek 50% | ani jedno ani drugie 1%
+  powrot do 45% zakresu w 3 sesji: zwykla 49% | ostrozna 15% | najpierw nowy dolek 51% | ani jedno ani drugie 0%
+  powrot do 45% zakresu w 5 sesji: zwykla 49% | ostrozna 15% | najpierw nowy dolek 51% | ani jedno ani drugie 0%
+  powrot do 85% zakresu w 1 sesji: zwykla 12% | ostrozna 5% | najpierw nowy dolek 77% | ani jedno ani drugie 11%
+  powrot do 85% zakresu w 3 sesji: zwykla 16% | ostrozna 9% | najpierw nowy dolek 83% | ani jedno ani drugie 1%
+  powrot do 85% zakresu w 5 sesji: zwykla 17% | ostrozna 10% | najpierw nowy dolek 83% | ani jedno ani drugie 1%
+  po dojsciu do 45% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 62% (n=76)
+  po dojsciu do 85% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 38% (n=26)
+  nowy dolek w 10 sesjach po dniu spadkowym (bez warunku): 92%
+
+== 2020-2026: 115 dni spadkowych, mediana spadku -2.7%, zakresu 3.6%
+  powrot do 45% zakresu w 1 sesji: zwykla 47% | ostrozna 15% | najpierw nowy dolek 51% | ani jedno ani drugie 2%
+  powrot do 45% zakresu w 3 sesji: zwykla 48% | ostrozna 16% | najpierw nowy dolek 52% | ani jedno ani drugie 0%
+  powrot do 45% zakresu w 5 sesji: zwykla 48% | ostrozna 16% | najpierw nowy dolek 52% | ani jedno ani drugie 0%
+  powrot do 85% zakresu w 1 sesji: zwykla 12% | ostrozna 4% | najpierw nowy dolek 76% | ani jedno ani drugie 12%
+  powrot do 85% zakresu w 3 sesji: zwykla 17% | ostrozna 9% | najpierw nowy dolek 82% | ani jedno ani drugie 2%
+  powrot do 85% zakresu w 5 sesji: zwykla 17% | ostrozna 10% | najpierw nowy dolek 82% | ani jedno ani drugie 1%
+  po dojsciu do 45% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 64% (n=55)
+  po dojsciu do 85% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 35% (n=20)
+  nowy dolek w 10 sesjach po dniu spadkowym (bez warunku): 90%
+
+== 2020-2026, tylko piatki: 26 dni spadkowych, mediana spadku -2.8%, zakresu 3.4%
+  powrot do 45% zakresu w 1 sesji: zwykla 65% | ostrozna 35% | najpierw nowy dolek 35% | ani jedno ani drugie 0%
+  powrot do 45% zakresu w 3 sesji: zwykla 65% | ostrozna 35% | najpierw nowy dolek 35% | ani jedno ani drugie 0%
+  powrot do 45% zakresu w 5 sesji: zwykla 65% | ostrozna 35% | najpierw nowy dolek 35% | ani jedno ani drugie 0%
+  powrot do 85% zakresu w 1 sesji: zwykla 12% | ostrozna 4% | najpierw nowy dolek 58% | ani jedno ani drugie 31%
+  powrot do 85% zakresu w 3 sesji: zwykla 23% | ostrozna 15% | najpierw nowy dolek 73% | ani jedno ani drugie 4%
+  powrot do 85% zakresu w 5 sesji: zwykla 23% | ostrozna 15% | najpierw nowy dolek 73% | ani jedno ani drugie 4%
+  po dojsciu do 45% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 47% (n=17)
+  po dojsciu do 85% (w 5 sesji): nowy dolek w kolejnych 10 sesjach 17% (n=6)
+  nowy dolek w 10 sesjach po dniu spadkowym (bez warunku): 81%
