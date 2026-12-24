@@ -1,0 +1,51 @@
+
+== 2015-2026: 155 dni
+  tolerancja   0% zakresu,  3 sesji: zwykla 40% | ostrozna 15%
+  tolerancja   0% zakresu,  5 sesji: zwykla 40% | ostrozna 15%
+  tolerancja   0% zakresu, 10 sesji: zwykla 40% | ostrozna 15%
+  tolerancja  10% zakresu,  3 sesji: zwykla 43% | ostrozna 25%
+  tolerancja  10% zakresu,  5 sesji: zwykla 43% | ostrozna 25%
+  tolerancja  10% zakresu, 10 sesji: zwykla 43% | ostrozna 25%
+  tolerancja  20% zakresu,  3 sesji: zwykla 50% | ostrozna 34%
+  tolerancja  20% zakresu,  5 sesji: zwykla 50% | ostrozna 35%
+  tolerancja  20% zakresu, 10 sesji: zwykla 50% | ostrozna 35%
+  tolerancja  40% zakresu,  3 sesji: zwykla 61% | ostrozna 55%
+  tolerancja  40% zakresu,  5 sesji: zwykla 62% | ostrozna 57%
+  tolerancja  40% zakresu, 10 sesji: zwykla 62% | ostrozna 57%
+  cel osiagniety w ogole w 3 sesji: 66% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 19%, 75. percentyl 31%, bez poglebienia 22%
+  cel osiagniety w ogole w 5 sesji: 74% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 22%, 75. percentyl 39%, bez poglebienia 20%
+  cel osiagniety w ogole w 10 sesji: 83% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 24%, 75. percentyl 50%, bez poglebienia 18%
+
+== 2020-2026: 115 dni
+  tolerancja   0% zakresu,  3 sesji: zwykla 41% | ostrozna 16%
+  tolerancja   0% zakresu,  5 sesji: zwykla 41% | ostrozna 16%
+  tolerancja   0% zakresu, 10 sesji: zwykla 41% | ostrozna 16%
+  tolerancja  10% zakresu,  3 sesji: zwykla 44% | ostrozna 26%
+  tolerancja  10% zakresu,  5 sesji: zwykla 44% | ostrozna 26%
+  tolerancja  10% zakresu, 10 sesji: zwykla 44% | ostrozna 26%
+  tolerancja  20% zakresu,  3 sesji: zwykla 51% | ostrozna 36%
+  tolerancja  20% zakresu,  5 sesji: zwykla 52% | ostrozna 37%
+  tolerancja  20% zakresu, 10 sesji: zwykla 52% | ostrozna 37%
+  tolerancja  40% zakresu,  3 sesji: zwykla 61% | ostrozna 54%
+  tolerancja  40% zakresu,  5 sesji: zwykla 62% | ostrozna 55%
+  tolerancja  40% zakresu, 10 sesji: zwykla 62% | ostrozna 55%
+  cel osiagniety w ogole w 3 sesji: 66% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 19%, 75. percentyl 32%, bez poglebienia 24%
+  cel osiagniety w ogole w 5 sesji: 75% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 20%, 75. percentyl 41%, bez poglebienia 21%
+  cel osiagniety w ogole w 10 sesji: 84% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 24%, 75. percentyl 54%, bez poglebienia 19%
+
+== 2020-2026 tylko piatki: 26 dni
+  tolerancja   0% zakresu,  3 sesji: zwykla 65% | ostrozna 35%
+  tolerancja   0% zakresu,  5 sesji: zwykla 65% | ostrozna 35%
+  tolerancja   0% zakresu, 10 sesji: zwykla 65% | ostrozna 35%
+  tolerancja  10% zakresu,  3 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  10% zakresu,  5 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  10% zakresu, 10 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  20% zakresu,  3 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  20% zakresu,  5 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  20% zakresu, 10 sesji: zwykla 65% | ostrozna 42%
+  tolerancja  40% zakresu,  3 sesji: zwykla 73% | ostrozna 62%
+  tolerancja  40% zakresu,  5 sesji: zwykla 73% | ostrozna 62%
+  tolerancja  40% zakresu, 10 sesji: zwykla 73% | ostrozna 62%
+  cel osiagniety w ogole w 3 sesji: 81% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 4%, 75. percentyl 32%, bez poglebienia 43%
+  cel osiagniety w ogole w 5 sesji: 81% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 4%, 75. percentyl 32%, bez poglebienia 43%
+  cel osiagniety w ogole w 10 sesji: 92% | poglebienie pod dolek po drodze (w % zakresu dnia, z dniem trafienia): mediana 22%, 75. percentyl 56%, bez poglebienia 38%
