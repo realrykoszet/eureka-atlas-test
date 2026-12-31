@@ -1,0 +1,10 @@
+dni: 49 od 2026-10-01 do 2026-12-10
+wynik     bez reakcji  niepewne  przebity  zatrzymal  razem  zatrzymal % (z rozstrzygnietych)  zatrzymal % ostroznie (niepewne=przebity)
+rodzaj                                                                                                                                  
+kontrola            4         4        63         45    116                              41.7                                       40.2
+sciana              4         9        62         38    113                              38.0                                       34.9
+od dolu {'kontrola': 38.3, 'sciana': 37.2} {'kontrola': 50, 'sciana': 48}
+od gory {'kontrola': 44.3, 'sciana': 38.6} {'kontrola': 66, 'sciana': 65}
+dni z oboma rodzajami: 40 | sciany lepsze: 15 | kontrola lepsza: 20 | remis: 5
+QQQ co 10 $ n 55 zatrzymal % 36.0 {'przebity': np.int64(32), 'zatrzymal': np.int64(18), 'niepewne': np.int64(4), 'bez reakcji': np.int64(1)}
+QQQ x5 (nie x10) n 58 zatrzymal % 40.0 {'przebity': np.int64(30), 'zatrzymal': np.int64(20), 'niepewne': np.int64(5), 'bez reakcji': np.int64(3)}

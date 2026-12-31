@@ -1,0 +1,15 @@
+86 weekendow, 2024-12-13 - 2026-11-27
+wszystkie            n= 86 | luka med +0.01% ujemna 45% | doba med +0.50% plus 63% | dolek med -0.55% | zakres med 1.87%
+BTC <= -3%           n= 10 | luka med -0.90% ujemna 80% | doba med +0.31% plus 50% | dolek med -2.25% | zakres med 3.34%
+BTC <= -5%           n=  2 | luka med -1.60% ujemna 100% | doba med -1.43% plus 50% | dolek med -5.27% | zakres med 7.62%
+BTC <= -7%           n=0
+korelacja BTC-luka 0.47 | BTC-pierwsza doba 0.2
+
+Przypadki (w %):
+       fri  btc  btc_low  gap  mon  low  high
+2025-01-31 -4.2     -5.7 -1.7 -0.1 -2.9   0.0
+2025-03-07 -6.9     -7.2 -1.0 -3.6 -4.6  -0.3
+2025-04-04 -6.1     -7.4 -2.2  0.8 -5.9   5.0
+2025-06-20 -4.4     -5.1 -1.0  0.9 -1.4   1.0
+2025-10-10  1.2     -8.1  0.6  2.1  0.0   2.3
+2026-11-13 -4.5     -9.2  0.6 -2.7 -2.9   0.9

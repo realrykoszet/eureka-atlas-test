@@ -1,0 +1,31 @@
+Zwykly dzien 2015+: mediana +0.10% plus 55% zakres med 1.55% | dwa dni razem med +0.26% plus 58%
+wszystkie posiedzenia      n= 94 | 2 dni przed: med +0.23% plus 60% zakres 1.40% | dzien przed: med +0.10% plus 56% zakres 1.48% | oba razem med +0.21% sred +0.24% plus 57%
+podwyzka                   n= 21 | 2 dni przed: med -0.10% plus 43% zakres 1.87% | dzien przed: med +0.12% plus 62% zakres 1.69% | oba razem med +0.19% sred -0.13% plus 57%
+bez zmian                  n= 64 | 2 dni przed: med +0.30% plus 66% zakres 1.27% | dzien przed: med +0.09% plus 55% zakres 1.49% | oba razem med +0.22% sred +0.28% plus 56%
+obnizka                    n=  9 | 2 dni przed: med +0.73% plus 56% zakres 1.23% | dzien przed: med +0.03% plus 56% zakres 0.88% | oba razem med +0.24% sred +0.81% plus 67%
+wszystkie 2022-2026        n= 39 | 2 dni przed: med +0.43% plus 67% zakres 1.78% | dzien przed: med +0.03% plus 51% zakres 1.65% | oba razem med +0.40% sred +0.25% plus 56%
+podwyzki 2022-2026         n= 12 | 2 dni przed: med -0.33% plus 42% zakres 1.92% | dzien przed: med +0.13% plus 58% zakres 2.16% | oba razem med +0.14% sred -0.24% plus 50%
+zgodnosc kierunku: 2 dni przed (razem) vs dzien decyzji: 52 % | korelacja 0.01
+
+Dzien decyzji, dane godzinowe (w %): przed = 9:00-14:00 NY, po = 14:00-16:00 NY
+      data       typ  przed  zakres_przed    po  zakres_po
+2024-07-31 bez zmian   0.41          1.06  0.34       0.97
+2024-09-18   obnizka  -0.15          0.76 -0.48       1.69
+2024-11-07   obnizka   0.93          1.03  0.20       0.45
+2024-12-18   obnizka   0.03          0.64 -3.58       3.84
+2025-01-29 bez zmian  -0.62          1.20  0.31       0.99
+2025-03-19 bez zmian   0.27          1.16  0.74       1.97
+2025-05-07 bez zmian  -0.57          0.95  0.67       1.88
+2025-06-18 bez zmian   0.21          0.77 -0.54       0.86
+2025-07-30 bez zmian   0.23          0.43 -0.25       0.99
+2025-09-17   obnizka  -0.28          1.18  0.08       1.26
+2025-10-29   obnizka  -0.03          0.47  0.10       0.92
+2025-12-10   obnizka  -0.22          0.60  0.72       1.04
+2026-01-28 bez zmian  -0.39          0.76 -0.08       0.38
+2026-03-18 bez zmian  -0.00          0.81 -0.92       1.10
+2026-04-29 bez zmian   0.09          0.70  0.32       0.67
+2026-06-17 bez zmian  -0.08          0.86 -1.55       1.96
+2026-07-29 bez zmian  -0.67          2.10 -1.41       2.80
+2026-09-16  podwyzka   0.26          0.63 -0.79       1.65
+2026-10-28 bez zmian  -0.12          0.62  0.44       0.75
+mediany: {'zakres_przed': 0.77, 'zakres_po': 1.04} | przed na plus 42 %
