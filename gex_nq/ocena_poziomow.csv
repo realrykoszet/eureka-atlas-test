@@ -116,3 +116,12 @@ data,okno,poziom,nq,start,dotkniety,czas,wynik,cofniecie,przejscie
 2026-12-30,sesja,put_qqq_3,28237,28088.75,False,,nie dotkniety,,
 2026-12-30,sesja,call_ndx_1,28068,28088.75,True,09:34,przebity,82.2,45.0
 2026-12-30,sesja,put_ndx_1,27765,28088.75,True,12:52,zatrzymal,51.2,27.5
+2026-12-31,sesja,flip,27846,27735.5,False,,nie dotkniety,,
+2026-12-31,sesja,call_qqq_1,27598,27735.5,True,09:42,przebity,112.8,40.0
+2026-12-31,sesja,call_qqq_2,28220,27735.5,False,,nie dotkniety,,
+2026-12-31,sesja,call_qqq_3,27805,27735.5,False,,nie dotkniety,,
+2026-12-31,sesja,put_qqq_1,27598,27735.5,True,09:42,przebity,112.8,40.0
+2026-12-31,sesja,put_qqq_2,27805,27735.5,False,,nie dotkniety,,
+2026-12-31,sesja,put_qqq_3,27390,27735.5,True,11:18,bez reakcji,28.5,38.0
+2026-12-31,sesja,call_ndx_1,28139,27735.5,False,,nie dotkniety,,
+2026-12-31,sesja,put_ndx_1,27256,27735.5,False,,nie dotkniety,,
