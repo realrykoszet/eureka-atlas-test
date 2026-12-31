@@ -1,0 +1,256 @@
+{
+ "data": "2026-12-31",
+ "policzono": "2026-12-31 08:49 NY",
+ "nq": 27601.5,
+ "nq_czas": "2026-12-31 08:04:00-05:00",
+ "vxn": 0.23049999237060548,
+ "instrumenty": {
+  "QQQ": {
+   "cena_rownowazna": 665.09,
+   "przelicznik": 41.50061,
+   "wspolne_minuty": 120,
+   "ostatnia_wspolna_minuta": "2026-12-31 08:04:00-05:00",
+   "gex_mld": -3.734,
+   "sciany_call": [
+    {
+     "strike": 665.0,
+     "nq": 27598,
+     "gex_mld": 0.74
+    },
+    {
+     "strike": 680.0,
+     "nq": 28220,
+     "gex_mld": 0.727
+    },
+    {
+     "strike": 670.0,
+     "nq": 27805,
+     "gex_mld": 0.668
+    },
+    {
+     "strike": 700.0,
+     "nq": 29050,
+     "gex_mld": 0.471
+    },
+    {
+     "strike": 695.0,
+     "nq": 28843,
+     "gex_mld": 0.453
+    }
+   ],
+   "sciany_put": [
+    {
+     "strike": 665.0,
+     "nq": 27598,
+     "gex_mld": -1.205
+    },
+    {
+     "strike": 670.0,
+     "nq": 27805,
+     "gex_mld": -1.109
+    },
+    {
+     "strike": 660.0,
+     "nq": 27390,
+     "gex_mld": -0.975
+    },
+    {
+     "strike": 650.0,
+     "nq": 26975,
+     "gex_mld": -0.899
+    },
+    {
+     "strike": 680.0,
+     "nq": 28220,
+     "gex_mld": -0.437
+    }
+   ],
+   "netto_plus": [
+    {
+     "strike": 695.0,
+     "nq": 28843,
+     "gex_mld": 0.393
+    },
+    {
+     "strike": 680.0,
+     "nq": 28220,
+     "gex_mld": 0.29
+    },
+    {
+     "strike": 685.0,
+     "nq": 28428,
+     "gex_mld": 0.197
+    },
+    {
+     "strike": 700.0,
+     "nq": 29050,
+     "gex_mld": 0.195
+    }
+   ],
+   "netto_minus": [
+    {
+     "strike": 650.0,
+     "nq": 26975,
+     "gex_mld": -0.586
+    },
+    {
+     "strike": 660.0,
+     "nq": 27390,
+     "gex_mld": -0.566
+    },
+    {
+     "strike": 665.0,
+     "nq": 27598,
+     "gex_mld": -0.466
+    },
+    {
+     "strike": 670.0,
+     "nq": 27805,
+     "gex_mld": -0.442
+    }
+   ],
+   "diagnostyka": {
+    "terminy": 27,
+    "terminy_z_wlasna_zmiennoscia": 26,
+    "transakcje_do_zmiennosci": 1353,
+    "sesja_zrodlowa": "2026-12-30",
+    "oi_lacznie": 12407480,
+    "zmiennosc_atm_najblizsze": {
+     "2026-12-31": 0.165,
+     "2027-01-04": 0.165,
+     "2027-01-05": 0.167,
+     "2027-01-06": 0.175,
+     "2027-01-07": 0.18,
+     "2027-01-08": 0.2
+    }
+   }
+  },
+  "^NDX": {
+   "cena_rownowazna": 27342.57,
+   "przelicznik": 1.00947,
+   "wspolne_minuty": 120,
+   "ostatnia_wspolna_minuta": "2026-12-30 16:00:00-05:00",
+   "gex_mld": -0.378,
+   "sciany_call": [
+    {
+     "strike": 27875.0,
+     "nq": 28139,
+     "gex_mld": 0.371
+    },
+    {
+     "strike": 27500.0,
+     "nq": 27760,
+     "gex_mld": 0.297
+    },
+    {
+     "strike": 27000.0,
+     "nq": 27256,
+     "gex_mld": 0.249
+    },
+    {
+     "strike": 28475.0,
+     "nq": 28745,
+     "gex_mld": 0.241
+    },
+    {
+     "strike": 28000.0,
+     "nq": 28265,
+     "gex_mld": 0.231
+    }
+   ],
+   "sciany_put": [
+    {
+     "strike": 27000.0,
+     "nq": 27256,
+     "gex_mld": -0.632
+    },
+    {
+     "strike": 27500.0,
+     "nq": 27760,
+     "gex_mld": -0.535
+    },
+    {
+     "strike": 26000.0,
+     "nq": 26246,
+     "gex_mld": -0.451
+    },
+    {
+     "strike": 27200.0,
+     "nq": 27458,
+     "gex_mld": -0.213
+    },
+    {
+     "strike": 26600.0,
+     "nq": 26852,
+     "gex_mld": -0.164
+    }
+   ],
+   "netto_plus": [
+    {
+     "strike": 27875.0,
+     "nq": 28139,
+     "gex_mld": 0.367
+    },
+    {
+     "strike": 28475.0,
+     "nq": 28745,
+     "gex_mld": 0.241
+    },
+    {
+     "strike": 27700.0,
+     "nq": 27962,
+     "gex_mld": 0.14
+    },
+    {
+     "strike": 27600.0,
+     "nq": 27861,
+     "gex_mld": 0.08
+    }
+   ],
+   "netto_minus": [
+    {
+     "strike": 26000.0,
+     "nq": 26246,
+     "gex_mld": -0.423
+    },
+    {
+     "strike": 27000.0,
+     "nq": 27256,
+     "gex_mld": -0.383
+    },
+    {
+     "strike": 27500.0,
+     "nq": 27760,
+     "gex_mld": -0.238
+    },
+    {
+     "strike": 27200.0,
+     "nq": 27458,
+     "gex_mld": -0.153
+    }
+   ],
+   "diagnostyka": {
+    "terminy": 40,
+    "terminy_z_wlasna_zmiennoscia": 15,
+    "transakcje_do_zmiennosci": 623,
+    "sesja_zrodlowa": "2026-12-30",
+    "oi_lacznie": 158401,
+    "zmiennosc_atm_najblizsze": {
+     "2026-12-31": 0.286,
+     "2027-01-04": 0.154,
+     "2027-01-05": 0.156,
+     "2027-01-06": 0.17,
+     "2027-01-07": 0.18,
+     "2027-01-08": 0.186
+    }
+   }
+  }
+ },
+ "gex_lacznie_mld": -4.112,
+ "gamma_flip_nq": 27846,
+ "gamma_flip_nq_wszystkie": [
+  27846
+ ],
+ "gamma_flip_tylko_QQQ": 27892,
+ "gamma_flip_tylko_NDX": 27689
+}
